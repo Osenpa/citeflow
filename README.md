@@ -8,7 +8,7 @@ CiteFlow is a free Windows app for people who write from PDFs. Collect the paper
 
 ![The CiteFlow library with six papers](images/library.png)
 
-CiteFlow is free and closed-source. The repository holds its documentation page, screenshots and issue tracker.
+CiteFlow is free, without a paid version.
 
 ## Read and take notes
 
@@ -16,10 +16,7 @@ Highlight a passage and attach a note to the page. Later, a click on the note op
 
 Scanned papers work too. CiteFlow can recognize their text on your PC, after you install the recognition component.
 
-<p>
-<img src="images/highlights-and-notes.png" width="49%" alt="A highlighted passage with a note on page 2">
-<img src="images/compare-passages.png" width="49%" alt="Passages with the same word from two papers">
-</p>
+![A highlighted passage with a note on page 2](images/highlights-and-notes.png)
 
 ## Cite
 
@@ -27,16 +24,13 @@ CiteFlow supports APA 7, MLA 9, Chicago 18 (author-date and notes) and IEEE. Whe
 
 Copy a quotation together with its citation and page number, or export the bibliography as Word, plain text, Markdown, HTML, RIS or BibTeX. References from RIS and BibTeX files can be matched to PDFs you already have.
 
-<p>
-<img src="images/bibliography.png" width="49%" alt="An APA 7 bibliography ready to copy or export">
-<img src="images/copy-with-citation.png" width="49%" alt="A quotation with its citation and printed page number">
-</p>
+![An APA 7 bibliography ready to copy or export](images/bibliography.png)
 
 ## Ask about your papers
 
 Choose one or more papers and ask a question. The answer comes from a language model and links to the pages it used, so you can read the passage yourself. Do that before you rely on an answer, because a model can be wrong.
 
-You decide where the answer is produced: with a compatible model on your PC, with the Osenpa service, which has a daily limit, or with your own API key. Before the first online question, CiteFlow shows what it will send and asks for permission.
+You decide where the answer is produced: with a compatible model on your PC, with the Osenpa service, which has a limit on free questions, or with your own API key. Before the first online question, CiteFlow shows what it will send and asks for permission.
 
 ![An answer with links to the cited pages](images/ask-your-sources.png)
 
@@ -47,8 +41,9 @@ You decide where the answer is produced: with a compatible model on your PC, wit
 The PDF files stay on your PC. Some features do go online:
 
 - When it looks up a reference, CiteFlow can send the DOI or the title of the paper to Crossref and other registries. You can switch this off in Settings.
-- When a project needs a translated title, it can send that title to a translation service.
-- An online question sends the question, selected excerpts and up to three earlier questions with their answers, after you allow it.
+- When a project needs a translated title, it can send that title to MyMemory, and to Google if MyMemory fails.
+- An online question sends the question, selected excerpts and up to three earlier questions with their answers, after you allow it. If you chose the Osenpa service, Osenpa forwards this text to Cloudflare or Anthropic. If one of them fails, the other can receive the same text. Osenpa does not store it. With your own API key, the text goes to your provider.
+- CiteFlow checks for updates every six hours, and it loads the public list of supporters when you open Donate.
 
 Questions answered by a model on your own PC stay there. The full list of services is on the [network and data page](https://osenpa.com/network-and-data#citeflow).
 
@@ -68,12 +63,18 @@ Zotero runs on more systems, saves sources from the browser and works inside Wor
 
 Windows 10 version 1809 or later, or Windows 11, x64. A local model needs more memory, depending on its size. The interface is available in 16 languages.
 
-The EXE is not signed, so Windows may call the publisher unknown. Compare its SHA-256 with the value on the [downloads page](https://osenpa.com/downloads) first.
+The EXE is not signed, so Windows may call the publisher unknown. The [downloads page](https://osenpa.com/downloads) has its SHA-256 and a VirusTotal report. Compare the SHA-256 first.
+
+## Review
+
+[Softpedia](https://www.softpedia.com/get/Others/Home-Education/CiteFlow.shtml) reviewed CiteFlow.
 
 ## Help and bug reports
 
 If a reference comes out wrong, [open an issue](https://github.com/Osenpa/citeflow/issues) with the DOI and the citation style. For anything private, write to support@osenpa.com.
 
 [Release notes](https://osenpa.com/releases) | [Export a bibliography to Word](https://osenpa.com/guides/export-bibliography-word-docx)
+
+CiteFlow is closed-source. This repository holds its product page and issue tracker.
 
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
