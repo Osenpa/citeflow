@@ -40,9 +40,9 @@ You decide where the answer is produced: with a compatible model on your PC, wit
 
 The PDF files stay on your PC. Some features do go online:
 
-- When it looks up a reference, CiteFlow can send the DOI or the title of the paper to Crossref and other registries. You can switch this off in Settings.
+- When it looks up a reference, CiteFlow can send the DOI or the title of the paper to Crossref and other registries. A lookup can start when you add a PDF or open a project. You can switch lookups off in Settings.
 - When a project needs a translated title, it can send that title to MyMemory, and to Google if MyMemory fails.
-- An online question sends the question, selected excerpts and up to three earlier questions with their answers, after you allow it. If you chose the Osenpa service, Osenpa forwards this text to Cloudflare or Anthropic. If one of them fails, the other can receive the same text. Osenpa does not store it. With your own API key, the text goes to your provider.
+- An online question sends the question, selected excerpts and up to three earlier questions with their answers, after you allow it. If you chose the Osenpa service, Osenpa forwards this text to Cloudflare or Anthropic. If one of them fails, the other can receive the same text. Osenpa does not store it. With your own API key, the text goes to your provider. The providers have their own retention rules, described on the network and data page.
 - CiteFlow checks for updates every six hours, and it loads the public list of supporters when you open Donate.
 
 Questions answered by a model on your own PC stay there. The full list of services is on the [network and data page](https://osenpa.com/network-and-data#citeflow).
@@ -63,7 +63,7 @@ Zotero runs on more systems, saves sources from the browser and works inside Wor
 
 Windows 10 version 1809 or later, or Windows 11, x64. A local model needs more memory, depending on its size. The interface is available in 16 languages.
 
-The EXE is not signed, so Windows may call the publisher unknown. The [release page](https://github.com/Osenpa/citeflow/releases/latest) and the [downloads page](https://osenpa.com/downloads) show its SHA-256 with a VirusTotal report. Compare the SHA-256 first.
+The EXE is not signed, so Windows may call the publisher unknown. The [release page](https://github.com/Osenpa/citeflow/releases/latest) and the [downloads page](https://osenpa.com/downloads) show its SHA-256 with a VirusTotal report. Compare the SHA-256 first. If you are unsure, use the Microsoft Store version.
 
 ## Review
 
