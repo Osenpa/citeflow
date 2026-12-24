@@ -4,11 +4,11 @@
 
 CiteFlow is a free Windows app for people who write from PDFs. Collect the papers for a project, read them, keep notes on the pages, and export a checked bibliography to Word when the draft is ready.
 
-[Get CiteFlow from Microsoft Store](https://apps.microsoft.com/detail/9P4BW6J22WT6?cid=github-citeflow) | [EXE from GitHub Releases](https://github.com/Osenpa/citeflow/releases/latest) | [Product page](https://osenpa.com/citeflow)
+[Get CiteFlow from the Microsoft Store](https://apps.microsoft.com/detail/9P4BW6J22WT6?cid=github-citeflow) | [EXE from GitHub Releases](https://github.com/Osenpa/citeflow/releases/latest) | [Product page](https://osenpa.com/citeflow)
 
 ![The CiteFlow library with six papers](images/library.png)
 
-CiteFlow is free, without a paid version.
+CiteFlow is completely free; there is no paid version.
 
 ## Read and take notes
 
