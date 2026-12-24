@@ -4,7 +4,7 @@
 
 CiteFlow is a free Windows app for people who write from PDFs. Collect the papers for a project, read them, keep notes on the pages, and export a checked bibliography to Word when the draft is ready.
 
-[Get CiteFlow from Microsoft Store](https://apps.microsoft.com/detail/9P4BW6J22WT6?cid=github-citeflow) | [Standalone EXE with SHA-256](https://osenpa.com/downloads) | [Product page](https://osenpa.com/citeflow)
+[Get CiteFlow from Microsoft Store](https://apps.microsoft.com/detail/9P4BW6J22WT6?cid=github-citeflow) | [EXE from GitHub Releases](https://github.com/Osenpa/citeflow/releases/latest) | [Product page](https://osenpa.com/citeflow)
 
 ![The CiteFlow library with six papers](images/library.png)
 
@@ -63,7 +63,7 @@ Zotero runs on more systems, saves sources from the browser and works inside Wor
 
 Windows 10 version 1809 or later, or Windows 11, x64. A local model needs more memory, depending on its size. The interface is available in 16 languages.
 
-The EXE is not signed, so Windows may call the publisher unknown. The [downloads page](https://osenpa.com/downloads) has its SHA-256 and a VirusTotal report. Compare the SHA-256 first.
+The EXE is not signed, so Windows may call the publisher unknown. The [release page](https://github.com/Osenpa/citeflow/releases/latest) and the [downloads page](https://osenpa.com/downloads) show its SHA-256 with a VirusTotal report. Compare the SHA-256 first.
 
 ## Review
 
@@ -75,6 +75,6 @@ If a reference comes out wrong, [open an issue](https://github.com/Osenpa/citefl
 
 [Release notes](https://osenpa.com/releases) | [Export a bibliography to Word](https://osenpa.com/guides/export-bibliography-word-docx)
 
-CiteFlow is closed-source. This repository holds its product page and issue tracker.
+CiteFlow is closed-source. This repository holds its product page, the issue tracker and the installer under Releases, and no source code.
 
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
